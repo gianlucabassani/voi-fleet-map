@@ -2,7 +2,7 @@
 
 Interactive map of the Copenhagen e-bike fleet, built from the Voi rider API.
 
-- GitHub Pages: https://gianlucabassani.github.io/voi-fleet-map/
+- Published: https://gianlucabassani.com/voi-fleet-map/ (GitHub Pages project site)
 - Story: https://gianlucabassani.com/blog/voi/
 
 - **Recorded replay** (default, no token): 4 snapshots taken on 2026-10-14 (06:56:14Z → 07:01:15Z) from `GET /edge/map/vehicles/12`, 1,925 tracks / 1,914 spots in the last snapshot. Group sizes and batteries are the values the map feed returns (battery in 10% buckets, group sizes rounded to 2/5/10/20). Markers are linked between snapshots by distance (the map feed sends no IDs).
